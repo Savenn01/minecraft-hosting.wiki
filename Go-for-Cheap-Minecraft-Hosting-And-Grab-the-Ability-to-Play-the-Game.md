@@ -1,4 +1,5 @@
 
+<img src="https://cloudfrosthosting.com/img/logo.png"></img>
 <p[ align="justify">Do you know the most significant aspect of hosting a Minecraft server is to grab the opportunity and the ability to play the game over the Internet along with your friend? This essence has drastically changed the face of the game allowing you to play together in team, create amazing things and fight against enemies. The source have become so important and perfect that people have started playing Minecraft for a long time and they have even found more control on their gaming extravaganzas.</p>
 
 <p[ align="justify">Besides, if you are also thinking about this new phrase of the gaming then without much ado you should also definitely go for Minecraft Server. This would undoubtedly bring up the wise investment method in the future. It says that if you own your own server, you will be the boss and you would be leading the league. Moreover, you also have the exact control on who will play the game and at the same time you will be able to create new things for the amazing gaming experience. </p>
